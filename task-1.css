@@ -1,0 +1,60 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: purple;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-div{
+    background-color: violet;
+    height: 80%;
+    width: 50%;
+    display: flex;
+}
+
+.l-div{
+    background-color: white;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.r-div{
+    background-color: pink;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    height: 10%;
+    width: 40%;
+    background-color: transparent;
+    border: none;
+    font-size: 30px;
+    font-weight: 900;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: red;
+    transition-duration: 3s;
+}
+
+.active{
+    background-color: red;
+}
